@@ -6,12 +6,12 @@
 
 ## Phase 1: Setup
 
-- [ ] T001 Remove the scripts `release:patch`, `release:minor` and `release:major` from `package.json` and delete their only target, `scripts/release.js`
+- [X] T001 Remove the scripts `release:patch`, `release:minor` and `release:major` from `package.json` and delete their only target, `scripts/release.js`
 
 ## Phase 2: Foundational
 
-- [ ] T002 [P] Record version 0.1.6 in `.release-please-manifest.json`
-- [ ] T003 [P] Create `release-please-config.json` with `release-type: node`, tags without a component, and `bootstrap-sha` set to the commit of `v0.1.6`
+- [X] T002 [P] Record version 0.1.6 in `.release-please-manifest.json`
+- [X] T003 [P] Create `release-please-config.json` with `release-type: node`, tags without a component, and `bootstrap-sha` set to the commit of `v0.1.6`
 
 ## Phase 3: User Story 1 - Release by merging a pull request (P1)
 
@@ -19,8 +19,8 @@
 
 **Independent test**: "First release" in `quickstart.md`.
 
-- [ ] T004 [US1] Create the job `release-please` in `.github/workflows/release.yml`, on push to `main`, with the outputs `release_created` and `tag_name`
-- [ ] T005 [US1] Add the job `publish` to `.github/workflows/release.yml`: check out the tag, type check, build, publish through trusted publishing
+- [X] T004 [US1] Create the job `release-please` in `.github/workflows/release.yml`, on push to `main`, with the outputs `release_created` and `tag_name`
+- [X] T005 [US1] Add the job `publish` to `.github/workflows/release.yml`: check out the tag, type check, build, publish through trusted publishing
 
 ## Phase 4: User Story 2 - The version follows from the changes (P2)
 
@@ -28,7 +28,7 @@
 
 **Independent test**: compare the proposed version with the table in `plan.md`.
 
-- [ ] T006 [US2] Set `bump-minor-pre-major` to `true` in `release-please-config.json`
+- [X] T006 [US2] Set `bump-minor-pre-major` to `true` in `release-please-config.json`
 
 ## Phase 5: User Story 3 - Recover from a failed publish (P3)
 
@@ -36,11 +36,11 @@
 
 **Independent test**: "Repeat a failed publish" in `quickstart.md`.
 
-- [ ] T007 [US3] Add `workflow_dispatch` with the required input `tag` to `.github/workflows/release.yml`; it runs only `publish`
+- [X] T007 [US3] Add `workflow_dispatch` with the required input `tag` to `.github/workflows/release.yml`; it runs only `publish`
 
 ## Phase 6: Polish
 
-- [ ] T008 Run the checks under "Before the merge" in `specs/001-release-pr-flow/quickstart.md`
+- [X] T008 Run the checks under "Before the merge" in `specs/001-release-pr-flow/quickstart.md`
 
 ## Dependencies
 
