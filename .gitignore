@@ -2,3 +2,21 @@ node_modules
 dist
 *.log
 .DS_Store
+.npmrc
+.envrc.local
+.direnv/
+.worktrees/
+__pycache__/
+
+# Generated per developer by `spaex install`
+.agents/skills/speckit-*/
+.claude/skills/speckit-*/
+.specify/integrations/claude.manifest.json
+.specify/integrations/codex.manifest.json
+# If committed, `spaex install` skips the extensions in a fresh checkout
+.specify/extensions/.registry
+.spaex/manifest.json.lock
+.spaex/install.lock
+.spaex/composer.log
+
+graphify-out/
