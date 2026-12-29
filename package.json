@@ -37,7 +37,8 @@
   "scripts": {
     "build": "tsup src/index.ts src/vue.ts --format cjs,esm --dts --external vue",
     "dev": "tsup --watch",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "pnpm build && node --test"
   },
   "author": "haex",
   "license": "ISC",

@@ -66,7 +66,9 @@ export function useMarketplace(options?: UseMarketplaceOptions): UseMarketplaceR
   const categories = ref<CategoryWithCount[]>([])
 
   // Helper to wrap async operations
+  let running = 0
   async function withLoading<T>(fn: () => Promise<T>): Promise<T> {
+    running++
     isLoading.value = true
     error.value = null
     try {
@@ -75,7 +77,8 @@ export function useMarketplace(options?: UseMarketplaceOptions): UseMarketplaceR
       error.value = e instanceof Error ? e : new Error(String(e))
       throw e
     } finally {
-      isLoading.value = false
+      running--
+      isLoading.value = running > 0
     }
   }
 
