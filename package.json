@@ -37,10 +37,7 @@
   "scripts": {
     "build": "tsup src/index.ts src/vue.ts --format cjs,esm --dts --external vue",
     "dev": "tsup --watch",
-    "typecheck": "tsc --noEmit",
-    "release:patch": "node scripts/release.js patch",
-    "release:minor": "node scripts/release.js minor",
-    "release:major": "node scripts/release.js major"
+    "typecheck": "tsc --noEmit"
   },
   "author": "haex",
   "license": "ISC",
