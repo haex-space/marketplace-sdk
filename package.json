@@ -1,6 +1,6 @@
 {
   "name": "@haex-space/marketplace-sdk",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "SDK for interacting with the Haex Marketplace API",
   "repository": {
     "type": "git",
