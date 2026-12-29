@@ -59,9 +59,14 @@ test('a single request ends loading on success and on failure', async () => {
   assert.equal(api.isLoading.value, false)
 })
 
-test('instances do not share the loading state', () => {
+test('instances do not share the loading state', async () => {
   const one = setup()
   const other = setup()
   one.api.fetchCategories()
+  const request = other.api.fetchCategories()
+
+  other.succeed(0)
+  await request
   assert.equal(other.api.isLoading.value, false)
+  assert.equal(one.api.isLoading.value, true)
 })
